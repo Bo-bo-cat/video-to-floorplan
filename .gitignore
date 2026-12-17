@@ -1,0 +1,6 @@
+data/
+results/reconstructions/
+results/modal_raw/
+demo/
+__pycache__/
+*.pyc
